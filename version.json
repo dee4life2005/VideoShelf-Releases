@@ -1,0 +1,7 @@
+{
+    "version":  "2.1.0",
+    "url":  "https://github.com/dee4life2005/VideoShelf-Releases/releases/download/v2.1.0/VideoShelf-Setup-2.1.0.exe",
+    "sha256":  "369a440827f0fc5fbe74a13c067c52a70ccbe380a3fff478e737c9547fbfcf44",
+    "size":  58008301,
+    "notes":  "## Changes\n\n- VideoShelf finds its own updates. It looks for a new version when it starts, offers each one once, and installs it only when you say so. You can switch this off in Settings, under General.\n- After an update, What\u0027s new shows what changed. Version history, on the About page, lists every version.\n- Downloads can be added to the wall that\u0027s playing, beside your own videos: right-click a download, or pick several and use the bar.\n- Right-click a video on a wall and choose Remove from wall. The next one in the queue takes its place.\n\n## Fixes\n\n- An empty space on a wall is black, so it no longer looks like a video that\u0027s still loading."
+}
